@@ -1,31 +1,33 @@
-### Hi, I'm Ye Htet Maung Maung 👋
+# Hi, I'm Ye Htet Maung Maung
 
-Backend Developer with two years of experience building and maintaining ERP platforms used daily by 100+ SME clients, plus independent projects across the same stack.
+Backend Software Developer with nearly two years of professional experience building and maintaining Java/Spring Boot applications for multi-tenant ERP systems serving 100+ businesses and 500+ users.
 
----
+## Technical Skills
 
-### Stack
+**Backend:** Java, Spring Boot, Spring AOP, JPA/Hibernate, REST APIs
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Database:** SQL, MySQL, Stored Procedures
 
----
+**Frontend:** JavaScript, TypeScript, Vue.js, Vuetify, HTML, CSS
 
-### Featured Projects
+**Tools:** Git, GitHub, GitLab, Maven
 
-**[DocuParse](https://github.com/john-yhmm/docuparse)** — AI-powered invoice-processing tool that extracts structured data from various formats in seconds, using the Claude API. [Live demo](https://docuparse-five.vercel.app/)
+**Reporting:** JasperReports, Apache POI
 
----
+## Featured Project
 
-### Connect
+### [DocuParse](https://github.com/john-yhmm/docuparse)
 
-[LinkedIn](https://www.linkedin.com/in/ye-htet-maung-maung-a81431266/) · [johnyehtetmgmg@gmail.com](mailto:johnyehtetmgmg@gmail.com)
+AI-powered invoice and receipt processing application that extracts structured financial data using the Claude API.
+
+- Extracts vendor information, dates, totals, taxes, and line items.
+- Provides invoice management, search, and spending dashboards.
+- Supports CSV exports for financial workflows.
+
+**Tech Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Supabase, Claude API.
+
+[Live Demo](https://docuparse-five.vercel.app)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/john-yhmm) · [Email](mailto:johnyehtetmgmg@gmail.com)
